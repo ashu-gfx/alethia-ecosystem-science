@@ -1,0 +1,6 @@
+{
+  "name": "alethia — Ecosystem Science & Enterprise Strategy",
+  "description": "End-to-end environmental intelligence powered by science, blockchain, and transparent data you can trust.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
